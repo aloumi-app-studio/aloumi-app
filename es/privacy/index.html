@@ -254,7 +254,7 @@
 <main class="legal">
 <div class="wrap">
 <h1>Política de privacidad</h1>
-  <p class="updated">Aloumi — Última actualización: 20 de octubre de 2026</p>
+  <p class="updated">Aloumi — Última actualización: 30 de noviembre de 2026</p>
 
   <p>Esta Política explica qué datos recoge <strong>Aloumi</strong> («la app», «nosotros»), con qué finalidad, sobre qué base jurídica, durante cuánto tiempo los conserva y cómo puede usted ejercer sus derechos. Aloumi es una app de recetas con IA para Android, publicada por <strong>JEYLAB</strong> (SARL de derecho francés, Registro Mercantil de París 943 632 588, domicilio social: 6 rue Émile Dubois, 75014 París), «responsable del tratamiento» en el sentido del RGPD (contacto al final, datos completos en el <a href="/es/legal-notice/">aviso legal</a>).</p>
 
@@ -275,8 +275,8 @@
       <td>Ejecución del contrato</td>
     </tr>
     <tr>
-      <td>Imágenes de sus recetas y de sus joyas: ilustraciones generadas por IA, fotos que usted añade y, cuando importa desde un enlace, la imagen principal de la fuente (foto destacada de la página web o miniatura de la publicación)</td>
-      <td>Cuando se genera una imagen, cuando añade una foto o cuando importa una receta desde un enlace</td>
+      <td>Imágenes de sus recetas y de sus joyas: ilustraciones generadas por IA, fotos que usted añade, la imagen principal de la fuente cuando importa desde un enlace (foto destacada de la página web o miniatura de la publicación) y la primera foto depositada cuando importa desde fotos</td>
+      <td>Cuando se genera una imagen, cuando añade una foto o cuando importa una receta desde un enlace o desde fotos</td>
       <td>Visualización de sus contenidos en sus dispositivos y para las personas con las que los comparte (Google Firebase Storage). La imagen de la fuente es una imagen de acceso público, que nuestro servidor descarga desde el enlace que nos envía y guarda en el espacio de almacenamiento de su cuenta para ilustrar la receta; no se utiliza para ningún otro fin y puede sustituirla en cualquier momento.</td>
       <td>Ejecución del contrato; para una persona que pudiera aparecer en la imagen de la fuente, interés legítimo (ilustrar la receta que ha elegido importar)</td>
     </tr>
@@ -289,7 +289,7 @@
     <tr>
       <td>Fotos y documentos de una receta que quiere importar</td>
       <td>Cuando importa una receta desde fotos o un documento</td>
-      <td>Se depositan temporalmente en un espacio de almacenamiento privado, propio de su cuenta (Google Firebase Storage), donde solo nuestro servidor los vuelve a leer para extraer la receta con la API de Gemini. Se <strong>eliminan en cuanto la receta le ha llegado</strong> y, en cualquier caso, automáticamente <strong>como máximo unos dos días</strong> después del depósito.</td>
+      <td>Se depositan temporalmente en un espacio de almacenamiento privado, propio de su cuenta (Google Firebase Storage), donde solo nuestro servidor los vuelve a leer para extraer la receta con la API de Gemini. Salvo, en su caso, la primera foto depositada, que se conserva como imagen de la receta (véase la fila «Imágenes»), se <strong>eliminan en cuanto la receta le ha llegado</strong> y, en cualquier caso, automáticamente <strong>como máximo unos dos días</strong> después del depósito. Un PDF nunca se conserva.</td>
       <td>Ejecución del contrato</td>
     </tr>
     <tr>
@@ -379,7 +379,7 @@
     <li><strong>Contadores de uso de la IA</strong>: se conservan un máximo de <strong>13 meses</strong> y se eliminan con la cuenta.</li>
     <li><strong>Tokens antifraude</strong> (los dos hashes seudonimizados, derivados de la dirección de correo y del identificador de la cuenta de Google): se conservan <strong>24 meses</strong>, incluso <strong>después de eliminar la cuenta</strong>: es precisamente lo que impide volver a crear una cuenta para conseguir otra oferta de prueba. Pasado ese plazo se eliminan automáticamente. Se conservan sin ningún vínculo con su cuenta: ni identificador de cuenta, ni dirección de correo en claro.</li>
     <li><strong>Vídeos que pasan por una importación desde redes sociales</strong>: solo tránsito efímero — se eliminan justo después del análisis y nunca se conservan.</li>
-    <li><strong>Fotos y documentos depositados para una importación</strong>: se eliminan en cuanto la receta le ha llegado y, como máximo, unos <strong>dos días</strong> después del depósito.</li>
+    <li><strong>Fotos y documentos depositados para una importación</strong>: se eliminan en cuanto la receta le ha llegado y, como máximo, unos <strong>dos días</strong> después del depósito, salvo, en su caso, la primera foto depositada (nunca un PDF), que se conserva como imagen de la receta junto con los contenidos de su cuenta.</li>
     <li><strong>Identificador de notificaciones de su dispositivo</strong>: se conserva mientras ese dispositivo tenga la sesión iniciada en su cuenta; se retira al cerrar la sesión, en cuanto deja de ser válido y al eliminar la cuenta. Adjunto a una importación, solo se transmite durante esa importación.</li>
     <li><strong>Datos de compra</strong>: los eventos de pago transmitidos por RevenueCat se conservan en nuestros servidores durante <strong>90 días</strong> y después se eliminan automáticamente; se borran de inmediato al eliminar la cuenta. Su ficha en RevenueCat (identificador de cuenta e historial de compras) se elimina junto con su cuenta; Google Play, vendedor de sus compras, conserva sus propios justificantes de transacción conforme a su política de conservación.</li>
     <li><strong>Datos de fallos</strong>: Firebase Crashlytics los conserva 90 días.</li>
