@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /_src/
-Disallow: /assets/
 
 Sitemap: https://aloumi.app/sitemap.xml
