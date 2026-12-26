@@ -254,7 +254,7 @@
 <main class="legal">
 <div class="wrap">
 <h1>Privacy Policy</h1>
-  <p class="updated">Aloumi — Last updated: November 30, 2026</p>
+  <p class="updated">Aloumi — Last updated: December 25, 2026</p>
 
   <p>This Privacy Policy explains what data <strong>Aloumi</strong> ("the app", "we") collects, why, on what legal basis, how long it is kept, and how you can exercise your rights. Aloumi is an AI-powered recipe app for Android, published by <strong>JEYLAB</strong> (a French SARL, Paris Trade Register 943 632 588, registered office: 6 rue Émile Dubois, 75014 Paris), the "data controller" within the meaning of the GDPR (contact below, full details in the <a href="/en/legal-notice/">legal notice</a>).</p>
 
@@ -277,7 +277,7 @@
     <tr>
       <td>Images of your recipes and addresses: AI-generated illustrations, photos you add yourself, the main image of the source when you import from a link (the web page's featured photo or the post's thumbnail) and the first photo you upload when you import from photos</td>
       <td>When an image is generated, when you add a photo, or when you import a recipe from a link or from photos</td>
-      <td>Displaying your content on your devices and to the people you share it with (Google Firebase Storage). The source image is a publicly accessible image, downloaded by our server from the link you submit and saved to your account's storage area to illustrate the recipe; it is used for no other purpose, and you can replace it at any time.</td>
+      <td>Displaying your content on your devices and to the people you share it with (Google Firebase Storage). The source image is a publicly accessible image, downloaded from the link you submit, by your device or by our server, and saved to your account's storage area to illustrate the recipe; it is used for no other purpose, and you can replace it at any time.</td>
       <td>Performance of the contract; for any person who may appear in the source image, legitimate interest (illustrating the recipe you chose to import)</td>
     </tr>
     <tr>
@@ -290,6 +290,12 @@
       <td>Photos and documents of a recipe to import</td>
       <td>When you import a recipe from photos or a document</td>
       <td>Temporarily uploaded to a private storage area specific to your account (Google Firebase Storage), where only our server reads them back to extract the recipe with the Gemini API. Apart from the first photo you uploaded where applicable, kept as the recipe image (see the "Images" row), they are <strong>deleted as soon as the recipe has reached you</strong>, and in any case automatically <strong>no later than about two days</strong> after upload. A PDF is never kept.</td>
+      <td>Performance of the contract</td>
+    </tr>
+    <tr>
+      <td>Web page of a recipe to import</td>
+      <td>When you import a recipe from a link</td>
+      <td>Your device may open the page itself: the website then sees your IP address, as it would in a browser. The page is temporarily uploaded to your account's private storage area, used to extract the recipe with the Gemini API, then erased.</td>
       <td>Performance of the contract</td>
     </tr>
     <tr>
@@ -380,6 +386,7 @@
     <li><strong>Anti-fraud tokens</strong> (the two pseudonymized hashes, derived from the email address and from the identifier of the Google account): retained for <strong>24 months</strong>, including <strong>beyond account deletion</strong> — this is precisely what prevents recreating an account to obtain a new trial offer. After that period they are deleted automatically. They are stored without any link to your account: no account identifier, no email address in clear text.</li>
     <li><strong>Videos relayed during a social media import</strong>: ephemeral transit only — deleted immediately after analysis, never retained.</li>
     <li><strong>Photos and documents uploaded for an import</strong>: deleted as soon as the recipe has reached you, and no later than about <strong>two days</strong> after upload — except, where applicable, the first photo you uploaded (never a PDF), kept as the recipe image along with your account content.</li>
+    <li><strong>Web page uploaded for an import</strong>: deleted as soon as the recipe has reached you, and no later than about <strong>two days</strong> after upload.</li>
     <li><strong>Your device's notification identifier</strong>: kept as long as that device is signed in to your account; removed when you sign out, as soon as it is no longer valid, and when the account is deleted. When attached to an import, it is only carried for the duration of that import.</li>
     <li><strong>Purchase data</strong>: payment events sent by RevenueCat are kept on our servers for <strong>90 days</strong>, then deleted automatically, and erased immediately when the account is deleted. Your RevenueCat record (account identifier and purchase history) is deleted with your account; Google Play, the seller of your purchases, keeps its own transaction records under its retention policy.</li>
     <li><strong>Crash data</strong>: retained by Firebase Crashlytics for 90 days.</li>

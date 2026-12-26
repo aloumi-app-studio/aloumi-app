@@ -254,7 +254,7 @@
 <main class="legal">
 <div class="wrap">
 <h1>Politique de confidentialité</h1>
-  <p class="updated">Aloumi — Dernière mise à jour : 30 novembre 2026</p>
+  <p class="updated">Aloumi — Dernière mise à jour : 25 décembre 2026</p>
 
   <p>Cette politique explique quelles données <strong>Aloumi</strong> (« l'application », « nous ») collecte, pourquoi, sur quelle base légale, combien de temps elles sont conservées, et comment exercer vos droits. Aloumi est une application Android de recettes assistée par IA, éditée par la société <strong>JEYLAB</strong> (SARL, RCS Paris 943 632 588, siège : 6 rue Émile Dubois, 75014 Paris), responsable de traitement au sens du RGPD (contact ci-dessous, informations complètes dans les <a href="/fr/legal-notice/">mentions légales</a>).</p>
 
@@ -277,7 +277,7 @@
     <tr>
       <td>Images de vos recettes et de vos adresses : illustrations générées par IA, photos que vous ajoutez vous-même, l'image principale de la source lors d'un import depuis un lien (photo d'illustration de la page web ou vignette de la publication) et la première photo déposée lors d'un import depuis des photos</td>
       <td>À la génération d'une image, quand vous ajoutez une photo, ou à l'import d'une recette depuis un lien ou depuis des photos</td>
-      <td>Affichage de votre contenu sur vos appareils et chez les personnes avec qui vous le partagez (Google Firebase Storage). L'image de la source est une image accessible publiquement, téléchargée par notre serveur depuis le lien que vous soumettez et enregistrée dans l'espace de stockage de votre compte pour illustrer la recette ; elle n'est utilisée à aucune autre fin et vous pouvez la remplacer à tout moment.</td>
+      <td>Affichage de votre contenu sur vos appareils et chez les personnes avec qui vous le partagez (Google Firebase Storage). L'image de la source est une image accessible publiquement, téléchargée depuis le lien que vous soumettez, par votre appareil ou par notre serveur, et enregistrée dans l'espace de stockage de votre compte pour illustrer la recette ; elle n'est utilisée à aucune autre fin et vous pouvez la remplacer à tout moment.</td>
       <td>Exécution du contrat ; pour une personne éventuellement visible sur l'image de la source, intérêt légitime (illustrer la recette que vous avez choisi d'importer)</td>
     </tr>
     <tr>
@@ -290,6 +290,12 @@
       <td>Photos et documents d'une recette à importer</td>
       <td>Quand vous importez une recette depuis des photos ou un document</td>
       <td>Déposés temporairement dans un espace de stockage privé, propre à votre compte (Google Firebase Storage), où seul notre serveur les relit pour en extraire la recette avec l'API Gemini. Hormis, le cas échéant, la première photo déposée, conservée comme image de la recette (voir la ligne « Images »), ils sont <strong>supprimés dès que la recette vous est parvenue</strong>, et dans tous les cas automatiquement <strong>au plus tard environ deux jours</strong> après le dépôt. Un PDF n'est jamais conservé.</td>
+      <td>Exécution du contrat</td>
+    </tr>
+    <tr>
+      <td>Page web d'une recette à importer</td>
+      <td>Quand vous importez une recette depuis un lien</td>
+      <td>Votre appareil peut ouvrir lui-même la page : le site voit alors votre adresse IP, comme dans un navigateur. La page est déposée temporairement dans l'espace de stockage privé de votre compte, sert à extraire la recette avec l'API Gemini, puis est effacée.</td>
       <td>Exécution du contrat</td>
     </tr>
     <tr>
@@ -380,6 +386,7 @@
     <li><strong>Jetons anti-fraude</strong> (les deux empreintes pseudonymisées, dérivées de l'adresse e-mail et de l'identifiant du compte Google) : conservés <strong>24 mois</strong>, y compris <strong>au-delà de la suppression du compte</strong> — c'est précisément ce qui empêche de recréer un compte pour obtenir une nouvelle offre d'essai. Passé ce délai, ils sont supprimés automatiquement. Ils sont conservés sans aucun lien avec votre compte : ni identifiant de compte, ni adresse e-mail en clair.</li>
     <li><strong>Vidéos relayées lors d'un import réseau social</strong> : transit éphémère uniquement — supprimées immédiatement après l'analyse, jamais conservées.</li>
     <li><strong>Photos et documents déposés pour un import</strong> : supprimés dès que la recette vous est parvenue, et au plus tard environ <strong>deux jours</strong> après le dépôt — hormis, le cas échéant, la première photo déposée (jamais un PDF), conservée comme image de la recette avec le contenu de votre compte.</li>
+    <li><strong>Page web déposée pour un import</strong> : supprimée dès que la recette vous est parvenue, et au plus tard environ <strong>deux jours</strong> après le dépôt.</li>
     <li><strong>Identifiant de notification de votre appareil</strong> : conservé tant que cet appareil est connecté à votre compte ; retiré à la déconnexion, dès qu'il n'est plus valide, et à la suppression du compte. Joint à un import, il n'est porté que le temps de cet import.</li>
     <li><strong>Données d'achat</strong> : les événements de paiement transmis par RevenueCat sont conservés <strong>90 jours</strong> sur nos serveurs puis supprimés automatiquement, et effacés immédiatement à la suppression du compte. Votre fiche chez RevenueCat (identifiant de compte et historique de vos achats) est supprimée avec votre compte ; Google Play, vendeur de vos achats, conserve ses propres pièces de transaction selon sa politique de conservation.</li>
     <li><strong>Données de plantage</strong> : conservées 90 jours par Firebase Crashlytics.</li>

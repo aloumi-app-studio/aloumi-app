@@ -254,7 +254,7 @@
 <main class="legal">
 <div class="wrap">
 <h1>Datenschutzerklärung</h1>
-  <p class="updated">Aloumi – Zuletzt aktualisiert: 30. November 2026</p>
+  <p class="updated">Aloumi – Zuletzt aktualisiert: 25. Dezember 2026</p>
 
   <p>Diese Datenschutzerklärung erläutert, welche Daten <strong>Aloumi</strong> („die App“, „wir“) erhebt, zu welchem Zweck, auf welcher Rechtsgrundlage, wie lange sie gespeichert werden und wie Sie Ihre Rechte ausüben können. Aloumi ist eine KI-gestützte Rezept-App für Android, herausgegeben von <strong>JEYLAB</strong> (französische SARL, Handelsregister Paris 943 632 588, Sitz: 6 rue Émile Dubois, 75014 Paris), dem „Verantwortlichen“ im Sinne der DSGVO (Kontakt unten, vollständige Angaben im <a href="/de/legal-notice/">Impressum</a>).</p>
 
@@ -277,7 +277,7 @@
     <tr>
       <td>Bilder Ihrer Rezepte und Adressen: von der KI erzeugte Illustrationen, Fotos, die Sie selbst hinzufügen, beim Import über einen Link das Hauptbild der Quelle (Titelfoto der Webseite oder Vorschaubild des Beitrags) und beim Import aus Fotos das erste hochgeladene Foto</td>
       <td>Wenn ein Bild erzeugt wird, wenn Sie ein Foto hinzufügen oder beim Import eines Rezepts über einen Link oder aus Fotos</td>
-      <td>Anzeige Ihrer Inhalte auf Ihren Geräten und bei den Personen, mit denen Sie sie teilen (Google Firebase Storage). Das Bild der Quelle ist ein öffentlich zugängliches Bild, das unser Server über den von Ihnen übermittelten Link herunterlädt und im Speicherbereich Ihres Kontos ablegt, um das Rezept zu bebildern; es wird zu keinem anderen Zweck verwendet, und Sie können es jederzeit ersetzen.</td>
+      <td>Anzeige Ihrer Inhalte auf Ihren Geräten und bei den Personen, mit denen Sie sie teilen (Google Firebase Storage). Das Bild der Quelle ist ein öffentlich zugängliches Bild, das Ihr Gerät oder unser Server über den von Ihnen übermittelten Link herunterlädt und das im Speicherbereich Ihres Kontos abgelegt wird, um das Rezept zu bebildern; es wird zu keinem anderen Zweck verwendet, und Sie können es jederzeit ersetzen.</td>
       <td>Vertragserfüllung; für eine auf dem Bild der Quelle gegebenenfalls erkennbare Person berechtigtes Interesse (Bebilderung des Rezepts, das Sie zum Import ausgewählt haben)</td>
     </tr>
     <tr>
@@ -290,6 +290,12 @@
       <td>Fotos und Dokumente eines zu importierenden Rezepts</td>
       <td>Wenn Sie ein Rezept aus Fotos oder einem Dokument importieren</td>
       <td>Vorübergehend in einem privaten, Ihrem Konto zugeordneten Speicherbereich (Google Firebase Storage) abgelegt, wo nur unser Server sie liest, um das Rezept mit der Gemini-API zu extrahieren. Mit Ausnahme des gegebenenfalls als Rezeptbild aufbewahrten ersten hochgeladenen Fotos (siehe Zeile „Bilder“) werden sie <strong>gelöscht, sobald das Rezept bei Ihnen angekommen ist</strong>, in jedem Fall automatisch <strong>spätestens etwa zwei Tage</strong> nach dem Hochladen. Ein PDF wird nie aufbewahrt.</td>
+      <td>Vertragserfüllung</td>
+    </tr>
+    <tr>
+      <td>Webseite eines zu importierenden Rezepts</td>
+      <td>Wenn Sie ein Rezept über einen Link importieren</td>
+      <td>Ihr Gerät kann die Seite selbst öffnen: Die Website sieht dann Ihre IP-Adresse, wie in einem Browser. Die Seite wird vorübergehend im privaten Speicherbereich Ihres Kontos abgelegt, dient dazu, das Rezept mit der Gemini-API zu extrahieren, und wird danach gelöscht.</td>
       <td>Vertragserfüllung</td>
     </tr>
     <tr>
@@ -380,6 +386,7 @@
     <li><strong>Betrugsschutz-Tokens</strong> (die beiden pseudonymisierten Hashes, abgeleitet aus der E-Mail-Adresse und aus der Kennung des Google-Kontos): <strong>24 Monate</strong> aufbewahrt, auch <strong>über die Kontolöschung hinaus</strong> – genau dies verhindert, dass ein Konto neu angelegt wird, um erneut ein Testangebot zu erhalten. Nach Ablauf dieser Frist werden sie automatisch gelöscht. Sie werden ohne jede Verknüpfung mit Ihrem Konto aufbewahrt: weder eine Kontokennung noch die E-Mail-Adresse im Klartext.</li>
     <li><strong>Beim Social-Media-Import weitergeleitete Videos</strong>: nur flüchtiger Transit – unmittelbar nach der Analyse gelöscht, nie aufbewahrt.</li>
     <li><strong>Für einen Import hochgeladene Fotos und Dokumente</strong>: gelöscht, sobald das Rezept bei Ihnen angekommen ist, spätestens etwa <strong>zwei Tage</strong> nach dem Hochladen – ausgenommen gegebenenfalls das erste hochgeladene Foto (nie ein PDF), das als Rezeptbild zusammen mit den Inhalten Ihres Kontos aufbewahrt wird.</li>
+    <li><strong>Für einen Import abgelegte Webseite</strong>: gelöscht, sobald das Rezept bei Ihnen angekommen ist, spätestens etwa <strong>zwei Tage</strong> nach dem Ablegen.</li>
     <li><strong>Benachrichtigungskennung Ihres Geräts</strong>: aufbewahrt, solange dieses Gerät mit Ihrem Konto angemeldet ist; entfernt bei der Abmeldung, sobald sie nicht mehr gültig ist, und bei Löschung des Kontos. Einem Import beigefügt, wird sie nur für die Dauer dieses Imports mitgeführt.</li>
     <li><strong>Kaufdaten</strong>: die von RevenueCat übermittelten Zahlungsereignisse werden <strong>90 Tage</strong> auf unseren Servern aufbewahrt und danach automatisch gelöscht; bei Löschung des Kontos werden sie sofort entfernt. Ihr Datensatz bei RevenueCat (Kontokennung und Kaufverlauf) wird mit Ihrem Konto gelöscht; Google Play, der Verkäufer Ihrer Käufe, bewahrt seine eigenen Transaktionsbelege gemäß seiner Aufbewahrungsrichtlinie auf.</li>
     <li><strong>Absturzdaten</strong>: von Firebase Crashlytics 90 Tage aufbewahrt.</li>

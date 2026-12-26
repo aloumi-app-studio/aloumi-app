@@ -254,7 +254,7 @@
 <main class="legal">
 <div class="wrap">
 <h1>Informativa sulla privacy</h1>
-  <p class="updated">Aloumi — Ultimo aggiornamento: 30 novembre 2026</p>
+  <p class="updated">Aloumi — Ultimo aggiornamento: 25 dicembre 2026</p>
 
   <p>La presente Informativa spiega quali dati <strong>Aloumi</strong> («l'app», «noi») raccoglie, per quale finalità, su quale base giuridica, per quanto tempo li conserva e come Lei può esercitare i Suoi diritti. Aloumi è un'app di ricette con IA per Android, pubblicata da <strong>JEYLAB</strong> (SARL di diritto francese, Registro del commercio di Parigi 943 632 588, sede legale: 6 rue Émile Dubois, 75014 Parigi), «titolare del trattamento» ai sensi del GDPR (contatti in fondo, dati completi nelle <a href="/it/legal-notice/">note legali</a>).</p>
 
@@ -277,7 +277,7 @@
     <tr>
       <td>Immagini delle Sue ricette e dei Suoi indirizzi: illustrazioni generate dall'IA, foto che aggiunge personalmente, l'immagine principale della fonte quando importa da un link (foto di copertina della pagina web o miniatura del post) e la prima foto caricata quando importa da foto</td>
       <td>Quando viene generata un'immagine, quando aggiunge una foto o quando importa una ricetta da un link o da foto</td>
-      <td>Visualizzazione dei Suoi contenuti sui Suoi dispositivi e presso le persone con cui li condivide (Google Firebase Storage). L'immagine della fonte è un'immagine accessibile pubblicamente, scaricata dal nostro server a partire dal link che ci invia e salvata nello spazio di archiviazione del Suo account per illustrare la ricetta; non è utilizzata per nessun altro scopo e può sostituirla in qualsiasi momento.</td>
+      <td>Visualizzazione dei Suoi contenuti sui Suoi dispositivi e presso le persone con cui li condivide (Google Firebase Storage). L'immagine della fonte è un'immagine accessibile pubblicamente, scaricata a partire dal link che ci invia, dal Suo dispositivo o dal nostro server, e salvata nello spazio di archiviazione del Suo account per illustrare la ricetta; non è utilizzata per nessun altro scopo e può sostituirla in qualsiasi momento.</td>
       <td>Esecuzione del contratto; per una persona eventualmente visibile nell'immagine della fonte, legittimo interesse (illustrare la ricetta che ha scelto di importare)</td>
     </tr>
     <tr>
@@ -290,6 +290,12 @@
       <td>Foto e documenti di una ricetta da importare</td>
       <td>Quando importa una ricetta da foto o da un documento</td>
       <td>Caricati temporaneamente in uno spazio di archiviazione privato, riservato al Suo account (Google Firebase Storage), dove solo il nostro server li rilegge per estrarre la ricetta con l'API Gemini. A parte, se idonea, la prima foto caricata, conservata come immagine della ricetta (vedi la riga «Immagini»), vengono <strong>eliminati non appena la ricetta Le è pervenuta</strong> e, in ogni caso, automaticamente <strong>entro circa due giorni</strong> dal caricamento. Un PDF non viene mai conservato.</td>
+      <td>Esecuzione del contratto</td>
+    </tr>
+    <tr>
+      <td>Pagina web di una ricetta da importare</td>
+      <td>Quando importa una ricetta da un link</td>
+      <td>Il Suo dispositivo può aprire direttamente la pagina: il sito vede allora il Suo indirizzo IP, come in un browser. La pagina viene caricata temporaneamente nello spazio di archiviazione privato del Suo account, serve a estrarre la ricetta con l'API Gemini e poi viene cancellata.</td>
       <td>Esecuzione del contratto</td>
     </tr>
     <tr>
@@ -380,6 +386,7 @@
     <li><strong>Token antifrode</strong> (i due hash pseudonimizzati, derivati dall'indirizzo e-mail e dall'identificativo dell'account Google): conservati per <strong>24 mesi</strong>, anche <strong>oltre l'eliminazione dell'account</strong> — è precisamente ciò che impedisce di ricreare un account per ottenere una nuova offerta di prova. Trascorso tale periodo vengono eliminati automaticamente. Sono conservati senza alcun collegamento con il Suo account: né identificativo dell'account, né indirizzo e-mail in chiaro.</li>
     <li><strong>Video transitati durante un'importazione da social</strong>: solo transito effimero — eliminati subito dopo l'analisi, mai conservati.</li>
     <li><strong>Foto e documenti caricati per un'importazione</strong>: eliminati non appena la ricetta Le è pervenuta, ed entro circa <strong>due giorni</strong> dal caricamento — salvo, se idonea, la prima foto caricata (mai un PDF), conservata come immagine della ricetta insieme ai contenuti del Suo account.</li>
+    <li><strong>Pagina web caricata per un'importazione</strong>: eliminata non appena la ricetta Le è pervenuta, ed entro circa <strong>due giorni</strong> dal caricamento.</li>
     <li><strong>Identificativo di notifica del Suo dispositivo</strong>: conservato finché il dispositivo è collegato al Suo account; rimosso al logout, non appena non è più valido e alla cancellazione dell'account. Allegato a un'importazione, viene portato solo per la durata di quell'importazione.</li>
     <li><strong>Dati di acquisto</strong>: gli eventi di pagamento trasmessi da RevenueCat sono conservati sui nostri server per <strong>90 giorni</strong>, poi eliminati automaticamente, e cancellati subito alla cancellazione dell'account. La Sua scheda presso RevenueCat (identificativo di account e cronologia degli acquisti) viene eliminata insieme al Suo account; Google Play, venditore dei Suoi acquisti, conserva i propri documenti di transazione secondo la sua politica di conservazione.</li>
     <li><strong>Dati di crash</strong>: conservati da Firebase Crashlytics per 90 giorni.</li>
